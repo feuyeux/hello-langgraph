@@ -19,7 +19,7 @@ tiktoken==0.14.0
 lxml==6.2.1
 #
 IPython==9.19.1
-python-dotenv==1.2.4
+python-dotenv==1.2.5
 #
 tavily-python==0.8.5
 #
